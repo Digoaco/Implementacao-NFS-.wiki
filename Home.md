@@ -43,7 +43,7 @@ Na janela que vai abrir é necessário informar o nome da máquina virtual, usou
 
 ![virtualbox04](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/a78f288c-f0f3-4cc2-b33b-c8fc7e8487b1)
 
-Na janela seguinte definiu-se 2048 Mb para Memória Base e apenas 1 CPU em Processadores.   
+Na janela seguinte definiu-se 8000 Mb (8 Gb) para Memória Base e apenas 1 CPU em Processadores.   
  
 
 ![virtualbox06](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/46dca0a8-a265-4908-b043-9f5d6badb07d)
@@ -53,3 +53,11 @@ Na próxima janela define-se o tamanho do disco rígido virtual que no caso foi 
 ![virtualbox07](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/12b65025-b801-47b7-8850-415299382a9c)  
 
 Agora é só conferir se está tudo ok na janela de Sumário da Máquina e clicar em Próximo.
+
+![virtualbox08](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/107664e6-8f8b-405f-b0f9-ab698fc1baaf)
+
+Nesse momento já temos a máquina virtual chamada Mint, e do lado é possível ver as informação de configuração da máquina, agora com a máquina selecionada é preciso clicar no botão Iniciar logo no topo da área central, assim vamos iniciar a máquina para fazer a instalação do Sistema Operacional. 
+
+![virtualbox09](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/9e615bff-f8b0-4a6b-8068-8e708019638f)
+
+Na tela que se abre é necessário selecionar o arquivo ISO do SO escolhe que neste caso foi o Mint e clicar em Montar e Tentar Novo Boot.
