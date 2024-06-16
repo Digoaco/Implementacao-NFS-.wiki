@@ -29,7 +29,7 @@ Armazenamento: 20 Gb
 Memória Principal: 8 Gb   
 Sistema Operacional: Linux Mint  
 
-Neste momento a instalção do VirtualBox será ignorado, porém toda a documentação pode ser lida neste link https://www.virtualbox.org/manual/UserManual.html 
+Neste momento a instalção do VirtualBox será ignorado, porém toda a [Documentação](https://www.virtualbox.org/manual/UserManual.html) pode ser lida neste link.  
 
 ![virtualbox](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/4de88b8c-ef80-4ea5-bb7d-be61ef602a76)  
 
@@ -60,4 +60,8 @@ Nesse momento já temos a máquina virtual chamada Mint, e do lado é possível 
 
 ![virtualbox09](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/9e615bff-f8b0-4a6b-8068-8e708019638f)
 
-Na tela que se abre é necessário selecionar o arquivo ISO do SO escolhe que neste caso foi o Mint e clicar em Montar e Tentar Novo Boot.
+Na tela que se abre é necessário selecionar o arquivo ISO do SO escolhe que neste caso foi o Mint e clicar em Montar e Tentar Novo Boot.  
+
+![virtualbox10](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/96a676ef-2a36-4788-9846-135f7353e144)
+
+Nesse momento é apresentado a tele de instalação do Mint, selecione OEM Install, o processo é muito simples tendo apenas que escolher o Idioma, Layout do Teclado, quando aparecer o alerta de que toda informação do disco será apagada nada de pânico é só clicar em próximo sem medo pois estamos trabalhando com um disco virtual, após isso basta informar o fuso horário, e os dados de acesso como nome do computador e senha, na [Documentação](https://linuxmint-installation-guide.readthedocs.io/pt-br/latest/install.html) oficial do Mint você pode ver todo o processo de forma detalhada.
