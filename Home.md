@@ -16,7 +16,7 @@ Neste exercício iremos
 5. Copiar arquivos de 1MB, 10MB, 50MB, 100MB, 1GB, 5GB e 10GB e detalhar cada etapa (prints e informações de saída)
 6. Documentar a etapa 5 usando CABO LAN (cat5 ou cat6) e WIFI para as cópias (especificar velocidade do cabo ou do WiFi para medição).
 
-# Instalação do NFS
+# Configuração da máquina física e criação da máquina virtual
 
 A máquina física utilizada para a instalação do servidor NFS foi:  
 Processado: Rayzen 5 5600G  
@@ -64,4 +64,20 @@ Na tela que se abre é necessário selecionar o arquivo ISO do SO escolhe que ne
 
 ![virtualbox10](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/96a676ef-2a36-4788-9846-135f7353e144)
 
-Nesse momento é apresentado a tele de instalação do Mint, selecione OEM Install, o processo é muito simples tendo apenas que escolher o Idioma, Layout do Teclado, quando aparecer o alerta de que toda informação do disco será apagada nada de pânico é só clicar em próximo sem medo pois estamos trabalhando com um disco virtual, após isso basta informar o fuso horário, e os dados de acesso como nome do computador e senha, na [Documentação](https://linuxmint-installation-guide.readthedocs.io/pt-br/latest/install.html) oficial do Mint você pode ver todo o processo de forma detalhada.
+Nesse momento é apresentado a tele de instalação do Mint, selecione OEM Install, o processo é muito simples tendo apenas que escolher o Idioma, Layout do Teclado, quando aparecer o alerta de que toda informação do disco será apagada nada de pânico é só clicar em próximo sem medo pois estamos trabalhando com um disco virtual, após isso basta informar o fuso horário, e os dados de acesso como nome do computador e senha, na [Documentação](https://linuxmint-installation-guide.readthedocs.io/pt-br/latest/install.html) oficial do Mint você pode ver todo o processo de forma detalhada.   
+
+# Instalação do NFS 
+Agora vamos instalar o servidor NFS, para isso abrimos o terminal e inserimos o seguinte comando sudo apt-get install nfs-kernel-server e damos enter e quando perguntar se quer continuar apertamos "S" para sim. 
+
+![NFS01](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/dcacaeb1-9c58-49ff-aab5-5f010dd28ab1)
+
+Após a instalação é necessário fazer as configuração do NFS, para iniciar vamos criar a pasta intranet, ainda no terminal inserimos o comando  mkdir /intranet, agora temos que editar o arquivo exports com o nano. 
+
+ 
+![NFS02](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/64eddef0-a8b1-4e00-88e1-d7f59274eb0a) 
+
+Agora com o nano aberto vamos editar o arquivo inserindo o código /intranet
+*(rw,sync,no_subtree_check,no_root_squash) no final do arquivo como na imagem abaixo, 
+
+
+![NFS03](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/4b057bb7-501f-4f13-ac1d-fbb00a7eb13b)
