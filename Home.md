@@ -37,4 +37,10 @@ Na tela inicial do Virtual box clique no menu Máquina > Novo ou (Ctrl+N)
 
 ![virtualbox02](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/46000e36-3331-418c-a39a-c2ea60bfa606)
 
-Na janela que vai abri é necessário informar o nome da máquina virtual, usou-se Mint, em Pasta deixou-se por padrão onde vai ser instalado a máquina mas você pode mudar caso queira, Imagem ISO deixou-se em branco, em Tipo selecionou-se Linux e em Versão usou-se Other Linix (64-bit) pois o Mint não foi encontrado na lista.
+Na janela que vai abrir é necessário informar o nome da máquina virtual, usou-se Mint, em Pasta deixou-se o padrão onde vai ser instalado a máquina mas você pode mudar caso queira, em Imagem ISO deixou-se em branco, em Tipo selecionou-se Linux e em Versão usou-se Other Linix (64-bit) pois o Mint não foi encontrado na lista, após isso clique em Próximo(N).
+
+![virtualbox04](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/a78f288c-f0f3-4cc2-b33b-c8fc7e8487b1)
+
+Na janela seguinte definiu-se 2048 Mb para Memória Base e apenas 1 CPU em Processadores.  
+
+![virtualbox06](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/46dca0a8-a265-4908-b043-9f5d6badb07d)
