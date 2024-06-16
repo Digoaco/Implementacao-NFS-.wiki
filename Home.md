@@ -1,0 +1,40 @@
+# Implementação NFS
+
+Este é um exercício de avaliação da disciplina Sistemas Distribuídos, curso Ciência da Computação do Instituto Federal de Educação, Ciência e Tecnologia do Maranhão - Campus Imperatriz. 
+Discentes: Diego Alves da Conceição Oliveira e Lúcio
+
+# **Network File System (NFS)**
+
+Neste exercício iremos 
+
+# Estrutura da Implementação
+
+1.  Instalação (configuração[especificação] de máquina, sistema operacional e prints de instalação dos serviços explicando os passos).
+2.  Montar cliente NSF 
+3.  Montar servidor NSF 
+4.  Interligar uma partição entre cliente e servidor usando NFS
+5. Copiar arquivos de 1MB, 10MB, 50MB, 100MB, 1GB, 5GB e 10GB e detalhar cada etapa (prints e informações de saída)
+6. Documentar a etapa 5 usando CABO LAN (cat5 ou cat6) e WIFI para as cópias (especificar velocidade do cabo ou do WiFi para medição).
+
+# Instalação do NFS
+
+A máquina física utilizada para a instalação do servidor NFS foi:  
+Processado: Rayzen 5 5600G  
+Memória RAM: 32 Gb 3200Mhz  
+Nvme: 1 tb Gen 3x4 
+SO: Windows 11 
+ 
+Utilizou-se nesse computador o VirtualBox para gerenciar a máquina virtual que recebeu a distribuição linux onde foi instalado o servidor NFS, a baixo tem-se a configuração da máquina:  
+Armazenamento: 20 Gb  
+Memória Principal: 8 Gb   
+Sistema Operacional: Linux Mint  
+
+Neste momento a instalção do VirtualBox será ignorado, porém toda a documentação pode ser lida neste link https://www.virtualbox.org/manual/UserManual.html 
+
+![virtualbox](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/4de88b8c-ef80-4ea5-bb7d-be61ef602a76)  
+
+Na tela inicial do Virtual box clique no menu Máquina > Novo ou (Ctrl+N)
+
+![virtualbox02](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/46000e36-3331-418c-a39a-c2ea60bfa606)
+
+Na janela que vai abri é necessário informar o nome da máquina virtual, usou-se Mint, em Pasta deixou-se por padrão onde vai ser instalado a máquina mas você pode mudar caso queira, Imagem ISO deixou-se em branco, em Tipo selecionou-se Linux e em Versão usou-se Other Linix (64-bit) pois o Mint não foi encontrado na lista.
