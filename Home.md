@@ -66,7 +66,7 @@ Na tela que se abre é necessário selecionar o arquivo ISO do SO escolhe que ne
 
 Nesse momento é apresentado a tele de instalação do Mint, selecione OEM Install, o processo é muito simples tendo apenas que escolher o Idioma, Layout do Teclado, quando aparecer o alerta de que toda informação do disco será apagada nada de pânico é só clicar em próximo sem medo pois estamos trabalhando com um disco virtual, após isso basta informar o fuso horário, e os dados de acesso como nome do computador e senha, na [Documentação](https://linuxmint-installation-guide.readthedocs.io/pt-br/latest/install.html) oficial do Mint você pode ver todo o processo de forma detalhada.   
 
-# Instalação do NFS 
+# Instalação do NFS (Lado Servidor)
 Agora vamos instalar o servidor NFS, para isso abrimos o terminal e inserimos o seguinte comando sudo apt-get install nfs-kernel-server e damos enter e quando perguntar se quer continuar apertamos "S" para sim. 
 
 ![NFS01](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/dcacaeb1-9c58-49ff-aab5-5f010dd28ab1)
@@ -92,12 +92,12 @@ Dessa forma estamos negando tudo, porém no arquivo seguinte vamos liberar, veja
 
 ![NFS04](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/c66f104d-cf91-4147-a616-093d39fc89cc) 
 
-Agora é necessário liberar o acesso a hosts específicos, o processo é bem semelhante ao passo anterior, porém dessa vez o arquivo a ser editado no nano será o hosts.allow, o comando seguinte deve ser inserido no terminal, #sudo nano /etc/hosts.allow, e quando o arquivo abrir deve ser inserido as seguintes linhas de texto:   
-portmap: 10.0.0.0/24
-lockd: 10.0.0.0/24
-rquotad 10.0.0.0/24
-mountd: 10.0.0.0/24
-statd: 10.0.0.0/24 
+Agora é necessário liberar o acesso a hosts específicos, o processo é bem semelhante ao passo anterior, porém dessa vez o arquivo a ser editado no nano será o hosts.allow, o comando seguinte deve ser inserido no terminal, #sudo nano /etc/hosts.allow, e quando o arquivo abrir deve ser inserido as seguintes linhas de texto:    
+portmap: 10.0.0.0/24    
+lockd: 10.0.0.0/24     
+rquotad 10.0.0.0/24     
+mountd: 10.0.0.0/24     
+statd: 10.0.0.0/24      
 
 Lembrando que o IP 10.0.0.0 deve ser trocado pelo IP utilizado na sua rede, veja na imagem abaixo como ficou o nosso arquivo. 
 
