@@ -77,7 +77,30 @@ Após a instalação é necessário fazer as configuração do NFS, para iniciar
 ![NFS02](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/64eddef0-a8b1-4e00-88e1-d7f59274eb0a) 
 
 Agora com o nano aberto vamos editar o arquivo inserindo o código /intranet
-*(rw,sync,no_subtree_check,no_root_squash) no final do arquivo como na imagem abaixo, dessa forma a pasta intranet passa ter permissão de leitura e escrita, além de atualização automática.
+*(rw,sync,no_subtree_check,no_root_squash) no final do arquivo como na imagem abaixo, dessa forma a pasta intranet passa ter leitura e escrita, além de atualização automática.
 
 
-![NFS03](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/4b057bb7-501f-4f13-ac1d-fbb00a7eb13b)
+![NFS03](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/4b057bb7-501f-4f13-ac1d-fbb00a7eb13b) 
+
+Agora vamos configurar as permissões, para isso vamos editar o arquivo hosts.deny utilizando o nano, no terminal vamos inserir o comando #sudo nano /etc/hosts.deny, com o arquivo aberto vamos inserir as seguintes linhas:   
+portmap: ALL   
+lockd: ALL  
+mountd: ALL  
+rquotad: ALL   
+Dessa forma estamos negando tudo, porém no arquivo seguinte vamos liberar, veja como ficou na imagem abaixo.
+
+
+![NFS04](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/c66f104d-cf91-4147-a616-093d39fc89cc) 
+
+Agora é necessário liberar o acesso a hosts específicos, o processo é bem semelhante ao passo anterior, porém dessa vez o arquivo a ser editado no nano será o hosts.allow, o comando seguinte deve ser inserido no terminal, #sudo nano /etc/hosts.allow, e quando o arquivo abrir deve ser inserido as seguintes linhas de texto:   
+portmap: 10.0.0.0/24
+lockd: 10.0.0.0/24
+rquotad 10.0.0.0/24
+mountd: 10.0.0.0/24
+statd: 10.0.0.0/24 
+
+Lembrando que o IP 10.0.0.0 deve ser trocado pelo IP utilizado na sua rede, veja na imagem abaixo como ficou o nosso arquivo. 
+
+![NFS05](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/1f934408-316a-4eb3-a84c-10b4e8826705)
+
+Agora é só reiniciar o serviço NFS, inserindo no terminal o seguinte comando #sudo /etc/init.d/nfs-kernel-server restart.
