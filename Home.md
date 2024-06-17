@@ -77,7 +77,7 @@ Após a instalação é necessário fazer as configuração do NFS, para iniciar
 ![NFS02](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/64eddef0-a8b1-4e00-88e1-d7f59274eb0a) 
 
 Agora com o nano aberto vamos editar o arquivo inserindo o código /intranet
-*(rw,sync,no_subtree_check,no_root_squash) no final do arquivo como na imagem abaixo, 
+*(rw,sync,no_subtree_check,no_root_squash) no final do arquivo como na imagem abaixo, dessa forma a pasta intranet passa ter permissão de leitura e escrita, além de atualização automática.
 
 
 ![NFS03](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/4b057bb7-501f-4f13-ac1d-fbb00a7eb13b)
