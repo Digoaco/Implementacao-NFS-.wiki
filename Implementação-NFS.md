@@ -203,4 +203,34 @@ Neste ponto iremos fazer cópia de arquivos de tamanhos diferentes e por meio de
 
 ![10Gb cat5e](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/156885a5-1055-423b-b5d7-79ad977557f0)       
 
+> Tabela Comparativa   
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/DESIGNER/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/DESIGNER/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Meio de   Transferência | Tamanho | Taxa de Transferência | Tempo
+-- | -- | -- | --
+Cat5e | 1MB | 3,56MB/s | 00:00:00
+Wi-fi | 1MB | 1,06MB/s | 00:00:00
+
+
+
+</body>
+
+</html>
 
