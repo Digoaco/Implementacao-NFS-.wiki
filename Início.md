@@ -104,3 +104,15 @@ Lembrando que o IP 10.0.0.0 deve ser trocado pelo IP utilizado na sua rede, veja
 ![NFS05](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/1f934408-316a-4eb3-a84c-10b4e8826705)
 
 Agora é só reiniciar o serviço NFS, inserindo no terminal o seguinte comando #sudo /etc/init.d/nfs-kernel-server restart.
+
+
+# 3. Instalação do NFS (Lado Cliente) 
+
+A instalação do cliente não exigem tanta configuração tornando o processo mais tranquilo, para iniciar usa-se o comando #sudo apt-get install nfs-common novamente vai ser notificado o tamanho do arquivo e perguntar se pode prosseguir, da mesma forma que foi feito na instalação do servidor, veja imagem abaixo.   
+
+![Instalação](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/7f3c9b81-049f-4369-93cb-915fca82ddd2) 
+
+
+Agora será criado a pasta no cliente que vai ser sincronizada com o servidor, o comando para isso é #sudo mkdir /media/intranet neste caso o diretório /intranet do cliente está sendo criada dentro do diretório /media, veja imagem abaixo. 
+
+![Criando diretório](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/b506c851-347c-4742-8f84-f66957ab9fac)
