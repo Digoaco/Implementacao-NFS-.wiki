@@ -204,6 +204,7 @@ Neste ponto iremos fazer cópia de arquivos de tamanhos diferentes e por meio de
 ![10Gb cat5e](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/156885a5-1055-423b-b5d7-79ad977557f0)       
 
 > Tabela Comparativa   
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -217,7 +218,47 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/DESIGNER/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/DESIGNER/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.79in .51in .79in .51in;
+	mso-header-margin:.31in;
+	mso-footer-margin:.31in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{mso-number-format:"hh\:mm\:ss";}
+.xl66
+	{font-weight:700;}
+-->
+</style>
 </head>
 
 <body link="#0563C1" vlink="#954F72">
@@ -225,12 +266,23 @@ href="file:///C:/Users/DESIGNER/AppData/Local/Temp/msohtmlclip1/01/clip_filelist
 
 Meio de   Transferência | Tamanho | Taxa de Transferência | Tempo
 -- | -- | -- | --
-Cat5e | 1MB | 3,56MB/s | 00:00:00
-Wi-fi | 1MB | 1,06MB/s | 00:00:00
+Cat5e | 1M | 3,56MB/s | 00:00:00
+Wi-fi | 1M | 1,06MB/s | 00:00:00
+Cat5e | 10M | 20,52MB/s | 00:00:00
+Wi-fi | 10M | 2,85MB/s | 00:00:03
+Cat5e | 100M | 40,52MB/s | 00:00:02
+Wi-fi | 100M | 4,60MB/s | 00:00:24
+Cat5e | 1G | 56,66MB/s | 00:00:17
+Wi-fi | 1G | 4,86MB/s | 00:03:28
+Cat5e | 5G | 66,18MB/s | 00:01:12
+Wi-fi | 5G | 3,69MB/s | 00:21:39
+Cat5e | 10G | 69,95MB/s | 00:02:34
+Wi-fi | 10G | 4,79MB/s | 00:37:38
 
 
 
 </body>
 
 </html>
+
 
