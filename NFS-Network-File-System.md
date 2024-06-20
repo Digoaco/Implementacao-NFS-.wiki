@@ -18,7 +18,7 @@ Discentes: Diego Alves da Conceição Oliveira e Lucio Gomes Pinto.
 A máquina física utilizada para a instalação do servidor NFS foi:  
 Processado: Rayzen 5 5600G  
 Memória RAM: 32 G 3200Mhz  
-Nvme: 1 tb Gen 3x4 
+HD: 500 Gb SATA 
 SO: Windows 11 
  
 Utilizou-se nesse computador o VirtualBox para gerenciar a máquina virtual que recebeu a distribuição linux onde foi instalado o servidor NFS, a baixo tem-se a configuração da máquina:  
