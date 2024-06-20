@@ -119,4 +119,9 @@ Agora será criado a pasta no cliente que vai ser sincronizada com o servidor, o
 
 
 #  4. Interligar uma partição entre cliente e servidor usando NFS 
-Com a pasta criada anteriormente agora vamos editar o arquivo de montagem das tabelas de partições do Linux fstab, para isso vamos usar o seguinte comando no terminal #sudo nano /etc/fstab quando abrir vamos inserir a seguinte linha de comando ip-servidor:/intranet /media/intranet nfs rw 0 0 dessa forma essa pasta fará parte da montagem do sistema como se fosse uma partição, 
+Com a pasta criada anteriormente agora vamos editar o arquivo de montagem das tabelas de partições do Linux fstab, para isso vamos usar o seguinte comando no terminal #sudo nano /etc/fstab quando abrir vamos inserir a seguinte linha de comando ip-servidor:/intranet /media/intranet nfs rw 0 0 dessa forma essa pasta fará parte da montagem do sistema como se fosse uma partição, por meio dessa linha adicionada eu informa a origem por meio do ip e a pasta do servidor, depois do espaço eu tenho o destino no cliente que é a /media/intranet, digo que é do tipo nfs de leitura e escrita, e por fim o ponto de montagem 0 0, veja como ficou na imagem abaixo.  
+
+
+![Config](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/49ffd412-9a70-44c0-a691-54e2904b6231) 
+
+E por fim é feito a montagem da partição por meio do comando #sudo mount ip-servidor:/intranet /media/intranet lembrando que ao ligar a máquina automaticamente esse ponto de montagem será iniciado. 
