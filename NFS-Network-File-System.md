@@ -203,7 +203,9 @@ Neste ponto iremos fazer cópia de arquivos de tamanhos diferentes e por meio de
 
 ![10Gb cat5e](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/156885a5-1055-423b-b5d7-79ad977557f0)       
 
-> Tabela Comparativa   
+> Tabela Comparativa  
+
+A velocidade abaixo do esperado no cabo Cat5e pode ter ocorrido pela utilização do HD SATA. 
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
