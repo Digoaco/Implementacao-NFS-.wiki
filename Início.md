@@ -9,10 +9,10 @@ Neste exercício iremos
 
 # Estrutura da Implementação
 
-1.  Instalação (configuração[especificação] de máquina, sistema operacional e prints de instalação dos serviços explicando os passos).
-2.  Montar cliente NSF 
-3.  Montar servidor NSF 
-4.  Interligar uma partição entre cliente e servidor usando NFS
+1. Instalação (configuração[especificação] de máquina, sistema operacional e prints de instalação dos serviços explicando os passos).
+2. Montar cliente NSF 
+3. Montar servidor NSF 
+4. Interligar uma partição entre cliente e servidor usando NFS
 5. Copiar arquivos de 1MB, 10MB, 50MB, 100MB, 1GB, 5GB e 10GB e detalhar cada etapa (prints e informações de saída)
 6. Documentar a etapa 5 usando CABO LAN (cat5 ou cat6) e WIFI para as cópias (especificar velocidade do cabo ou do WiFi para medição).
 
