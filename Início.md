@@ -16,7 +16,7 @@ Neste exercício iremos
 5. Copiar arquivos de 1MB, 10MB, 50MB, 100MB, 1GB, 5GB e 10GB e detalhar cada etapa (prints e informações de saída)
 6. Documentar a etapa 5 usando CABO LAN (cat5 ou cat6) e WIFI para as cópias (especificar velocidade do cabo ou do WiFi para medição).
 
-# Configuração da máquina física e criação da máquina virtual
+# 1. Instalação e configuração da máquina física e criação da máquina virtual
 
 A máquina física utilizada para a instalação do servidor NFS foi:  
 Processado: Rayzen 5 5600G  
@@ -66,7 +66,7 @@ Na tela que se abre é necessário selecionar o arquivo ISO do SO escolhe que ne
 
 Nesse momento é apresentado a tele de instalação do Mint, selecione OEM Install, o processo é muito simples tendo apenas que escolher o Idioma, Layout do Teclado, quando aparecer o alerta de que toda informação do disco será apagada nada de pânico é só clicar em próximo sem medo pois estamos trabalhando com um disco virtual, após isso basta informar o fuso horário, e os dados de acesso como nome do computador e senha, na [Documentação](https://linuxmint-installation-guide.readthedocs.io/pt-br/latest/install.html) oficial do Mint você pode ver todo o processo de forma detalhada.   
 
-# Instalação do NFS (Lado Servidor)
+# 2. Instalação do NFS (Lado Servidor)
 Agora vamos instalar o servidor NFS, para isso abrimos o terminal e inserimos o seguinte comando sudo apt-get install nfs-kernel-server e damos enter e quando perguntar se quer continuar apertamos "S" para sim. 
 
 ![NFS01](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/dcacaeb1-9c58-49ff-aab5-5f010dd28ab1)
