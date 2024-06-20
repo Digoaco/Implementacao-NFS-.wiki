@@ -124,4 +124,13 @@ Com a pasta criada anteriormente agora vamos editar o arquivo de montagem das ta
 
 ![Config](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/49ffd412-9a70-44c0-a691-54e2904b6231) 
 
-E por fim é feito a montagem da partição por meio do comando #sudo mount ip-servidor:/intranet /media/intranet lembrando que ao ligar a máquina automaticamente esse ponto de montagem será iniciado. 
+E por fim é feito a montagem da partição por meio do comando #sudo mount ip-servidor:/intranet /media/intranet lembrando que ao ligar a máquina automaticamente esse ponto de montagem será iniciado.   
+
+# 5. Copiar arquivos de 1MB, 10MB, 50MB, 100MB, 1GB, 5GB e 10GB  
+
+Neste ponto iremos fazer cópia de arquivos de tamanhos diferentes e por meio de cabo cat6 e wi-fi na rede 5G para demonstrar o desempenho do método, veja abaixo. 
+
+> Rede Wi-fi 5G 
+>> 1Mb 
+ 
+![1Mb wi-fi](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/a9ec5a2c-37c9-445a-9fb8-50ec8aa01922)
