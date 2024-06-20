@@ -130,7 +130,23 @@ E por fim é feito a montagem da partição por meio do comando #sudo mount ip-s
 
 Neste ponto iremos fazer cópia de arquivos de tamanhos diferentes e por meio de cabo cat6 e wi-fi na rede 5G para demonstrar o desempenho do método, veja abaixo. 
 
-> Rede Wi-fi 5G 
->> 1Mb 
+## Rede Wi-fi 5G 
+> 1Mb 
  
-![1Mb wi-fi](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/a9ec5a2c-37c9-445a-9fb8-50ec8aa01922)
+![1Mb wi-fi](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/a9ec5a2c-37c9-445a-9fb8-50ec8aa01922)  
+
+
+> 10Mb 
+
+![10Mb wi-fi](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/9f79ff50-00e6-406a-9367-c5c5fd69c7a3)
+
+
+> 100Mb 
+
+![100Mb wi-fi](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/291760d2-bed6-4bad-a24f-8368b2bfe05c)
+
+
+> 1GB
+
+![1Gb wi-fi](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/5828ec9a-bd1e-495c-b65f-7f5806746dc6)
+
