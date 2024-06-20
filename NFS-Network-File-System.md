@@ -10,20 +10,20 @@ Discentes: Diego Alves da Conceição Oliveira e Lucio Gomes Pinto.
 2. Montar cliente NSF 
 3. Montar servidor NSF 
 4. Interligar uma partição entre cliente e servidor usando NFS
-5. Copiar arquivos de 1MB, 10MB, 50MB, 100MB, 1GB, 5GB e 10GB e detalhar cada etapa (prints e informações de saída)
+5. Copiar arquivos de 1M, 10M, 50M, 100M, 1G, 5G e 10G e detalhar cada etapa (prints e informações de saída)
 6. Documentar a etapa 5 usando CABO LAN (cat5 ou cat6) e WIFI para as cópias (especificar velocidade do cabo ou do WiFi para medição).
 
 # 1. Instalação e configuração da máquina física e criação da máquina virtual
 
 A máquina física utilizada para a instalação do servidor NFS foi:  
 Processado: Rayzen 5 5600G  
-Memória RAM: 32 Gb 3200Mhz  
+Memória RAM: 32 G 3200Mhz  
 Nvme: 1 tb Gen 3x4 
 SO: Windows 11 
  
 Utilizou-se nesse computador o VirtualBox para gerenciar a máquina virtual que recebeu a distribuição linux onde foi instalado o servidor NFS, a baixo tem-se a configuração da máquina:  
-Armazenamento: 20 Gb  
-Memória Principal: 8 Gb   
+Armazenamento: 20 G  
+Memória Principal: 8 G   
 Sistema Operacional: Linux Mint  
 
 Neste momento a instalção do VirtualBox será ignorado, porém toda a [Documentação](https://www.virtualbox.org/manual/UserManual.html) pode ser lida neste link.  
@@ -40,12 +40,12 @@ Na janela que vai abrir é necessário informar o nome da máquina virtual, usou
 
 ![virtualbox04](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/a78f288c-f0f3-4cc2-b33b-c8fc7e8487b1)
 
-Na janela seguinte definiu-se 8000 Mb (8 Gb) para Memória Base e apenas 1 CPU em Processadores.   
+Na janela seguinte definiu-se 8000 M (8 G) para Memória Base e apenas 1 CPU em Processadores.   
  
 
 ![virtualbox06](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/46dca0a8-a265-4908-b043-9f5d6badb07d)
 
-Na próxima janela define-se o tamanho do disco rígido virtual que no caso foi 20 Gb.   
+Na próxima janela define-se o tamanho do disco rígido virtual que no caso foi 20 G.   
 
 ![virtualbox07](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/12b65025-b801-47b7-8850-415299382a9c)  
 
@@ -123,83 +123,83 @@ Com a pasta criada anteriormente agora vamos editar o arquivo de montagem das ta
 
 E por fim é feito a montagem da partição por meio do comando #sudo mount ip-servidor:/intranet /media/intranet lembrando que ao ligar a máquina automaticamente esse ponto de montagem será iniciado.   
 
-# 5. Copiar arquivos de 1MB, 10MB, 50MB, 100MB, 1GB, 5GB e 10GB  
+# 5. Copiar arquivos de 1M, 10M, 50M, 100M, 1G, 5G e 10G  
 
 Neste ponto iremos fazer cópia de arquivos de tamanhos diferentes e por meio de cabo Cat5e e Wi-fi na rede 5G para demonstrar o desempenho do método, veja abaixo. 
 
 ## Rede Wi-fi 5G 
-> 1Mb 
+> 1M 
  
 ![1Mb wi-fi](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/a9ec5a2c-37c9-445a-9fb8-50ec8aa01922)       
 
 
 
-> 10Mb 
+> 10M 
 
 ![10Mb wi-fi](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/9f79ff50-00e6-406a-9367-c5c5fd69c7a3)       
 
 
 
-> 100Mb 
+> 100M 
 
 ![100Mb wi-fi](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/291760d2-bed6-4bad-a24f-8368b2bfe05c)      
  
 
 
-> 1Gb
+> 1G
 
 ![1Gb wi-fi](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/5828ec9a-bd1e-495c-b65f-7f5806746dc6)     
 
 
 
-> 5Gb  
+> 5G 
 
 ![5Gb wi-fi](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/2513d91e-1202-4881-8762-ebbe6df99464)
 
 
 
-> 10Gb 
+> 10G 
 
 ![10Gb wi-fi](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/a3c57631-1bc3-414e-ac15-6c8893011373)      
 
 
 ## Rede Cabeada Cat5e     
 
-> 1Mb   
+> 1M   
 
 ![1Mb cat5e](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/1c514bbd-a7e3-4593-a92d-493fe8f2b40a)     
 
 
 
-> 10Mb    
+> 10M    
 
 ![10Mb cat5e](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/10fb1253-3628-424b-85a9-a6860af8abe7)       
 
 
 
 
-> 100Mb    
+> 100M    
  
 ![100Mb cat5e](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/20b5dbbb-a4fc-495d-bb5d-5aa16632ef06)       
 
 
 
 
-> 1Gb
+> 1G
    
 ![1Gb cat5e](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/20670026-cac3-42f3-9bf2-07b45b20a05c)         
 
 
 
 
-> 5Gb  
+> 5G  
 
 ![5Gb cat5e](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/9e75b611-d162-4417-95c1-127c70e9796c)       
 
 
 
 
-> 10Gb 
+> 10G 
 
 ![10Gb cat5e](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/156885a5-1055-423b-b5d7-79ad977557f0)       
 
