@@ -11,7 +11,7 @@ Discentes: Diego Alves da Conceição Oliveira e Lucio Gomes Pinto.
 3. Montar servidor NSF 
 4. Interligar uma partição entre cliente e servidor usando NFS
 5. Copiar arquivos de 1M, 10M, 50M, 100M, 1G, 5G e 10G e detalhar cada etapa (prints e informações de saída)
-6. Documentar a etapa 5 usando CABO LAN (cat5 ou cat6) e WIFI para as cópias (especificar velocidade do cabo ou do WiFi para medição).
+6. Documentar a etapa 5 usando CABO LAN (cat5e ou cat6) e WIFI para as cópias (especificar velocidade do cabo ou do WiFi para medição).
 
 # 1. Instalação e configuração da máquina física e criação da máquina virtual
 
