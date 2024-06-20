@@ -160,4 +160,47 @@ Neste ponto iremos fazer cópia de arquivos de tamanhos diferentes e por meio de
 
 > 10Gb 
 
-![10Gb wi-fi](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/a3c57631-1bc3-414e-ac15-6c8893011373)
+![10Gb wi-fi](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/a3c57631-1bc3-414e-ac15-6c8893011373)      
+
+
+## Rede Cabeada Cat5e     
+
+> 1Mb   
+
+![1Mb cat5e](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/1c514bbd-a7e3-4593-a92d-493fe8f2b40a)     
+
+
+
+> 10Mb    
+
+![10Mb cat5e](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/10fb1253-3628-424b-85a9-a6860af8abe7)       
+
+
+
+
+> 100Mb    
+ 
+![100Mb cat5e](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/20b5dbbb-a4fc-495d-bb5d-5aa16632ef06)       
+
+
+
+
+> 1Gb
+   
+![1Gb cat5e](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/20670026-cac3-42f3-9bf2-07b45b20a05c)         
+
+
+
+
+> 5Gb  
+
+![5Gb cat5e](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/9e75b611-d162-4417-95c1-127c70e9796c)       
+
+
+
+
+> 10Gb 
+
+![10Gb cat5e](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/156885a5-1055-423b-b5d7-79ad977557f0)       
+
+
