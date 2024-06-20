@@ -116,3 +116,7 @@ A instalação do cliente não exigem tanta configuração tornando o processo m
 Agora será criado a pasta no cliente que vai ser sincronizada com o servidor, o comando para isso é #sudo mkdir /media/intranet neste caso o diretório /intranet do cliente está sendo criada dentro do diretório /media, veja imagem abaixo. 
 
 ![Criando diretório](https://github.com/Digoaco/Implementacao-NFS-/assets/13697028/b506c851-347c-4742-8f84-f66957ab9fac)
+
+
+#  4. Interligar uma partição entre cliente e servidor usando NFS 
+Com a pasta criada anteriormente agora vamos editar o arquivo de montagem das tabelas de partições do Linux fstab, para isso vamos usar o seguinte comando no terminal #sudo nano /etc/fstab quando abrir vamos inserir a seguinte linha de comando ip-servidor:/intranet /media/intranet nfs rw 0 0 dessa forma essa pasta fará parte da montagem do sistema como se fosse uma partição, 
